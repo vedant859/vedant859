@@ -93,7 +93,7 @@ I'm a Computer Science graduate with a strong interest in Data Analytics and Bus
 
 📧 Email: ingalevedant632@gmail.com
 
-💼 Naukri: 
+💼 LinkedIn: https://www.linkedin.com/in/vedant-ingale-906b9b415?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 🐙 GitHub: github.com/vedant859
 
